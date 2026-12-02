@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-powered Epileptic Seizure Recognition
 ## Project background
 
@@ -10,3 +11,26 @@ The aim of this project is to use artificial intelligence to learn from brain el
 By exploring and comparing different AI models, this project demonstrates how artificial intelligence could support healthcare professionals, improve seizure monitoring, and potentially contribute to the development of early warning systems in the future.
 
 Ultimately, this project explores how AI can be used to address real-world healthcare challenges and improve people's lives.
+=======
+## Dataset
+
+This project uses the Epileptic Seizure Recognition dataset.
+
+- **Source:** [Kaggle](https://www.kaggle.com/datasets/yasserhessein/epileptic-seizure-recognition)
+- **Observations:** 11,500
+- **Features:** 178 EEG signal measurements
+- **Target:** 5 brain activity classes
+- **License:** Unknown on Kaggle
+
+### Data Installation
+
+Due to the unclear dataset license, the raw CSV file is not redistributed in this repository.
+
+To reproduce this project:
+
+1. Download the dataset from Kaggle.
+2. Place `EpilepticSeizureRecognition.csv` in the `data/` directory.
+3. Run the Jupyter notebooks in numerical order.
+
+This project is intended for educational and research purposes only.
+>>>>>>> 15c2371 (complete data understanding)
