@@ -1,5 +1,5 @@
 ## AI-powered Epileptic Seizure Recognition
-#Project background
+# Project background
 
 Epilepsy is a neurological disorder that affects millions of people worldwide. People with epilepsy may experience sudden seizures, which can cause uncontrolled movements, loss of consciousness, or temporary changes in behaviour. These unpredictable episodes can significantly affect their safety, independence, and quality of life.
 
